@@ -1,0 +1,66 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "DHHNGSP",
+      "name": "Henry Hub Natural Gas",
+      "frequency": "Daily, $/MMBtu",
+      "url": "https://fred.stlouisfed.org/series/DHHNGSP",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1997-01-07",
+      "last_observation": "2026-12-15",
+      "rows": 7810,
+      "sha256": "96419f65e8d63fd9b485cda55e2463f180b3a1a5c1b59580897420a6701d156a"
+    },
+    {
+      "series_id": "DCOILWTICO",
+      "name": "WTI Crude Oil",
+      "frequency": "Daily, $/barrel",
+      "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1986-01-02",
+      "last_observation": "2026-12-15",
+      "rows": 10684,
+      "sha256": "5626d77e9c5fc8b5a8c5019b445d1756f45279ed3149f3db374f7c0b09be22f9"
+    },
+    {
+      "series_id": "DHOILNYH",
+      "name": "NY Harbor Heating Oil",
+      "frequency": "Daily, $/gallon",
+      "url": "https://fred.stlouisfed.org/series/DHOILNYH",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHOILNYH",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1986-06-02",
+      "last_observation": "2026-12-15",
+      "rows": 10577,
+      "sha256": "dd4c9f78414b7d9038443b4ab5b9759459d9e33bdb18f1f512e14fb098f0a27e"
+    },
+    {
+      "series_id": "DJFUELUSGULF",
+      "name": "Gulf Coast Jet Fuel",
+      "frequency": "Daily, $/gallon",
+      "url": "https://fred.stlouisfed.org/series/DJFUELUSGULF",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DJFUELUSGULF",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1990-04-02",
+      "last_observation": "2026-12-15",
+      "rows": 9577,
+      "sha256": "2617730f8845200fb1dcab0a8c41510f7dff372caa4cfb59edf6e5f1f790c061"
+    },
+    {
+      "series_id": "DPROPANEMBTX",
+      "name": "Mont Belvieu Propane",
+      "frequency": "Daily, $/gallon",
+      "url": "https://fred.stlouisfed.org/series/DPROPANEMBTX",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DPROPANEMBTX",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1992-07-09",
+      "last_observation": "2026-12-15",
+      "rows": 8984,
+      "sha256": "63d4f81fe7419c51a13e6e7d022d17d3992035d4db1861e8319699ef1e0c0580"
+    }
+  ]
+}

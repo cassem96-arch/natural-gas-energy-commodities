@@ -1,0 +1,11 @@
+date_str,series_id,series_name,value,period_change,move_direction,trend_state,regime,is_unusual
+2024-01-12,DHHNGSP,Henry Hub Natural Gas,13.2,3.190476,Up,Uptrend,High,True
+2026-01-23,DHHNGSP,Henry Hub Natural Gas,30.72,2.648456,Up,Uptrend,High,True
+2025-01-17,DHHNGSP,Henry Hub Natural Gas,9.86,1.293023,Up,Uptrend,High,True
+2024-01-16,DHHNGSP,Henry Hub Natural Gas,3.25,-0.753788,Down,Uptrend,High,False
+2026-01-22,DHHNGSP,Henry Hub Natural Gas,8.42,0.697581,Up,Downtrend,High,True
+2026-02-04,DHHNGSP,Henry Hub Natural Gas,6.88,0.673966,Up,Uptrend,High,False
+2024-11-12,DHHNGSP,Henry Hub Natural Gas,1.92,0.586777,Up,Downtrend,Low,True
+2025-01-21,DHHNGSP,Henry Hub Natural Gas,4.4,-0.553753,Down,Uptrend,High,False
+2026-01-28,DHHNGSP,Henry Hub Natural Gas,9.34,-0.456661,Down,Uptrend,High,False
+2024-06-03,DHHNGSP,Henry Hub Natural Gas,2.55,0.432584,Up,Uptrend,Low,True

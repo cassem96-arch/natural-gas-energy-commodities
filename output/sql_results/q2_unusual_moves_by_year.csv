@@ -1,0 +1,16 @@
+series_id,series_name,year,total_unusual,up_flags,down_flags
+DCOILWTICO,WTI Crude Oil,2024,13.0,6.0,7.0
+DCOILWTICO,WTI Crude Oil,2025,16.0,8.0,8.0
+DCOILWTICO,WTI Crude Oil,2026,21.0,10.0,11.0
+DHHNGSP,Henry Hub Natural Gas,2024,19.0,10.0,9.0
+DHHNGSP,Henry Hub Natural Gas,2025,15.0,11.0,4.0
+DHHNGSP,Henry Hub Natural Gas,2026,20.0,10.0,10.0
+DHOILNYH,NY Harbor Heating Oil,2024,13.0,7.0,6.0
+DHOILNYH,NY Harbor Heating Oil,2025,18.0,11.0,7.0
+DHOILNYH,NY Harbor Heating Oil,2026,14.0,8.0,6.0
+DJFUELUSGULF,Gulf Coast Jet Fuel,2024,18.0,9.0,9.0
+DJFUELUSGULF,Gulf Coast Jet Fuel,2025,17.0,9.0,8.0
+DJFUELUSGULF,Gulf Coast Jet Fuel,2026,15.0,7.0,8.0
+DPROPANEMBTX,Mont Belvieu Propane,2024,24.0,11.0,13.0
+DPROPANEMBTX,Mont Belvieu Propane,2025,24.0,14.0,10.0
+DPROPANEMBTX,Mont Belvieu Propane,2026,21.0,14.0,7.0

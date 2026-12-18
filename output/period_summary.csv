@@ -1,0 +1,6 @@
+series_id,series_name,unit,change_kind,start_value,latest_value,total_change,min_value,min_date,max_value,max_date,max_drawdown,max_drawdown_date,unusual_days,latest_trend,latest_ma_short,latest_ma_long
+DHHNGSP,Henry Hub Natural Gas,$/MMBtu,pct,2.58,3.29,0.275194,1.21,2024-11-08,30.72,2026-01-23,-0.921224,2026-10-30,54,Uptrend,3.081,2.997
+DCOILWTICO,WTI Crude Oil,$/bbl,pct,71.89,77.73,0.081235,55.44,2025-12-16,114.58,2026-04-07,-0.392564,2026-07-06,50,Downtrend,83.998,93.0924
+DHOILNYH,NY Harbor Heating Oil,$/gal,pct,2.444,3.051,0.248363,1.589,2024-09-13,5.163,2026-09-15,-0.448072,2024-09-13,45,Downtrend,3.5043,4.1208
+DJFUELUSGULF,Gulf Coast Jet Fuel,$/gal,pct,2.365,2.712,0.146723,1.819,2025-05-07,4.705,2026-09-15,-0.423592,2026-12-15,50,Downtrend,3.2145,3.8856
+DPROPANEMBTX,Mont Belvieu Propane,$/gal,pct,0.699,0.935,0.337625,0.58,2025-11-06,1.285,2026-10-30,-0.414141,2025-11-06,69,Downtrend,0.9845,1.0488

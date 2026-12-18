@@ -1,0 +1,6 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+DHHNGSP,Henry Hub Natural Gas,$/MMBtu,pct,"Daily, $/MMBtu",True,True
+DCOILWTICO,WTI Crude Oil,$/bbl,pct,"Daily, $/barrel",False,False
+DHOILNYH,NY Harbor Heating Oil,$/gal,pct,"Daily, $/gallon",False,False
+DJFUELUSGULF,Gulf Coast Jet Fuel,$/gal,pct,"Daily, $/gallon",False,False
+DPROPANEMBTX,Mont Belvieu Propane,$/gal,pct,"Daily, $/gallon",False,False
